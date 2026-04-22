@@ -63,6 +63,7 @@ venv.bak/
 # Project specific
 data/
 *.csv
+urls.txt
 
 # IDEs and Editors
 .vscode/
